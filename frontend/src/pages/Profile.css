@@ -1,0 +1,16 @@
+.profile-page { padding-top: 100px; padding-bottom: 80px; }
+.profile-layout { display: grid; grid-template-columns: 260px 1fr; gap: 64px; }
+.profile-sidebar { text-align: center; }
+.avatar-circle {
+  width: 96px; height: 96px; border-radius: 50%; background: var(--black);
+  color: var(--white); font-family: var(--font-display); font-size: 40px; font-weight: 300;
+  display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+}
+.profile-sidebar h2 { font-size: 22px; font-weight: 400; margin-bottom: 6px; }
+.profile-sidebar p { font-size: 14px; color: var(--gray-600); }
+.admin-badge { display: inline-block; margin-top: 12px; padding: 4px 12px; background: var(--gold); color: var(--white); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; }
+.profile-form h1 { font-size: 36px; font-weight: 400; margin-bottom: 32px; }
+.profile-form h3 { font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-400); margin: 28px 0 16px; font-family: var(--font-body); font-weight: 500; border-top: 1px solid var(--gray-100); padding-top: 28px; }
+.profile-form h3:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+.form-group label span { font-size: 11px; color: var(--gray-400); text-transform: none; letter-spacing: 0; margin-left: 6px; }
+@media (max-width: 768px) { .profile-layout { grid-template-columns: 1fr; } .profile-sidebar { display: flex; align-items: center; gap: 20px; text-align: left; } .avatar-circle { margin: 0; } }

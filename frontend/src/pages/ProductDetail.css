@@ -1,0 +1,64 @@
+.product-detail { padding-top: 80px; padding-bottom: 80px; }
+.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--gray-400); margin-bottom: 40px; }
+.breadcrumb a:hover { color: var(--black); }
+.breadcrumb span { color: var(--gray-400); }
+
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-bottom: 80px; }
+
+/* Images */
+.detail-images { }
+.main-image { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--gray-100); border-radius: 4px; }
+.main-image img { width: 100%; height: 100%; object-fit: cover; }
+.main-image .discount-badge { position: absolute; top: 16px; left: 16px; background: var(--black); color: var(--white); font-size: 12px; padding: 4px 10px; border-radius: 2px; }
+.thumb-row { display: flex; gap: 10px; margin-top: 12px; }
+.thumb { width: 72px; height: 72px; overflow: hidden; border-radius: 2px; border: 2px solid transparent; transition: border-color 0.2s; }
+.thumb.active { border-color: var(--black); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Info */
+.detail-brand { font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; font-weight: 500; }
+.detail-name { font-size: clamp(24px, 3vw, 40px); font-weight: 400; margin-bottom: 16px; }
+.detail-rating { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--gray-600); margin-bottom: 24px; }
+.detail-rating .stars .star { font-size: 18px; }
+.detail-price { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.detail-price .price { font-size: 32px; font-weight: 500; }
+.detail-price .original-price { font-size: 18px; color: var(--gray-400); text-decoration: line-through; }
+.detail-desc { font-size: 15px; color: var(--gray-600); line-height: 1.8; margin-bottom: 28px; }
+
+.detail-meta { border-top: 1px solid var(--gray-100); border-bottom: 1px solid var(--gray-100); padding: 20px 0; margin-bottom: 28px; display: flex; flex-direction: column; gap: 10px; }
+.meta-row { display: flex; gap: 16px; font-size: 13px; }
+.meta-row > span:first-child { color: var(--gray-400); min-width: 100px; }
+.in-stock { color: #15803d; font-weight: 500; }
+.out-stock { color: #b91c1c; font-weight: 500; }
+.meta-row a:hover { color: var(--gold); }
+
+.detail-actions { display: flex; gap: 16px; align-items: center; }
+.qty-selector { display: flex; align-items: center; border: 1px solid var(--gray-200); border-radius: 2px; }
+.qty-selector button { width: 40px; height: 48px; font-size: 18px; color: var(--black); transition: background 0.15s; }
+.qty-selector button:hover { background: var(--gray-100); }
+.qty-selector span { width: 44px; text-align: center; font-size: 15px; font-weight: 500; }
+.add-btn { height: 48px; transition: all 0.3s; }
+.add-btn.added { background: var(--gold) !important; }
+
+/* Reviews */
+.reviews-section { border-top: 1px solid var(--gray-200); padding-top: 60px; }
+.reviews-section h2 { font-size: 32px; font-weight: 400; margin-bottom: 32px; }
+.no-reviews { color: var(--gray-600); font-size: 14px; margin-bottom: 32px; }
+.reviews-list { display: flex; flex-direction: column; gap: 24px; margin-bottom: 48px; }
+.review-card { padding: 24px; background: var(--cream); border-radius: 4px; }
+.review-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.reviewer-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--black); color: white; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 500; flex-shrink: 0; }
+.reviewer-name { font-weight: 500; font-size: 14px; margin-bottom: 4px; }
+.review-date { margin-left: auto; font-size: 12px; color: var(--gray-400); white-space: nowrap; }
+.review-comment { font-size: 14px; color: var(--gray-600); line-height: 1.7; }
+
+.review-form { background: var(--gray-100); padding: 32px; border-radius: 4px; max-width: 600px; }
+.review-form h3 { font-size: 22px; font-weight: 400; margin-bottom: 24px; }
+.review-form .stars .star { font-size: 28px; cursor: pointer; transition: color 0.1s; }
+.review-form textarea { resize: vertical; min-height: 100px; }
+
+@media (max-width: 768px) {
+  .detail-grid { grid-template-columns: 1fr; gap: 32px; }
+  .detail-actions { flex-wrap: wrap; }
+  .add-btn { width: 100%; }
+}
